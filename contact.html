@@ -1,180 +1,188 @@
-<!doctype html>
-<html>
+<!DOCTYPE html>
+<html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <script src="https://cdn.tailwindcss.com"></script>
-      <link href="./tailwind_output.css" rel="stylesheet">
-      <link rel="icon" href="./images/capinn.png" type="image/icon type">
-      <style>
-          @media (min-width: 950px) and (max-width:1280px) {
-    .address-mobile{
-        display: flex;
-        flex-direction: row;
-    }
-    .card-1{
-        width:600px
-    }
-}
-@media (min-width:1281px) {
-    .card-1{
-        margin-bottom: 32px;
-    }
-}
-        .message-box {
-            position: fixed;
-            bottom: 20px;
-            right: 20px;
-            padding: 15px 25px;
-            border-radius: 8px;
-            color: white;
-            font-weight: bold;
-            z-index: 1000;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-            display: none;
-        }
-        .message-box.success {
-            background-color: #4CAF50;
-        }
-        .message-box.error {
-            background-color: #cc3333;
-        }
-        .hidden {
-            display: none;
-        }
-      </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - VitalFoods</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
-    <section class="relative flex overflow-hidden flex-col min-h-screen bg-gray-900 justify-center items-center">
-       
 
-        <main class="self-center w-full max-w-md my-10 bg-gray-800 p-5 rounded-md shadow-sm">
-             <a href="#" onclick="history.back()" class="absolute top-25 px-3 py-2 text-white text-sm hover:text-gray-300 z-10  bg-indigo-600  rounded-[2rem]">
-            back </a>
-            <div class="text-center">
-                <h1 class="my-3 text-3xl font-semibold text-gray-100">Contact Us</h1>
-                <p class="text-gray-400">Fill up the form below to send us a message.</p>
-            </div>
-            <div class="m-7">
-                <form id="contactForm" class="flex flex-col self-stretch my-auto w-full text-base">
-                    <div class="mb-6">
-                        <label for="name" class="block mb-2 text-sm text-gray-400">Full Name</label>
-                        <input type="text" id="name" name="name" placeholder="John Doe" required class="w-full px-3 py-2 h-12 rounded-sm placeholder-gray-500 text-gray-900 bg-gray-100 text-sm focus:outline-none" />
-                    </div>
-                    <div class="mb-6">
-                        <label for="email" class="block mb-2 text-sm text-gray-400">Email Address</label>
-                        <input type="email" id="email" name="email" placeholder="john.doe@example.com" required class="w-full px-3 py-2 h-12 rounded-sm placeholder-gray-500 text-gray-900 bg-gray-100 text-sm focus:outline-none" />
-                    </div>
-                    <div class="mb-6">
-                        <label for="phone" class="block mb-2 text-sm text-gray-400">Phone Number (Optional)</label>
-                        <input type="tel" id="phone" name="phone" placeholder="+1 (555) 123-4567" class="w-full px-3 py-2 h-12 rounded-sm placeholder-gray-500 text-gray-900 bg-gray-100 text-sm focus:outline-none" />
-                    </div>
-                    <div class="mb-6">
-                        <label for="message" class="block mb-2 text-sm text-gray-400">Your Message</label>
-                        <textarea id="message" name="message" rows="5" placeholder="Type your message here..." required class="w-full px-3 py-2 rounded-sm placeholder-gray-500 text-gray-900 bg-gray-100 text-sm focus:outline-none"></textarea>
-                    </div>
-                    <div class="mb-6 flex justify-between items-center">
-                        <div class="flex items-center">
-                            <input type="checkbox" id="agree" name="agree" class="form-checkbox h-4 w-4 text-indigo-600 transition duration-150 ease-in-out" />
-                            <label for="agree" class="ml-2 text-sm text-gray-400">I agree to the <a href="#" class="text-indigo-600 hover:underline">terms and conditions</a></label>
-                        </div>
-                    </div>
-                    <div class="mb-6">
-                        <button type="submit" class="w-full px-3 py-4 text-white bg-indigo-600 rounded-md focus:bg-indigo-700 focus:outline-none">
-                            Send Message
-                        </button>
-                    </div>
-                </form>
-            </div>
-        </main>
 
-        <div class="mt-8 flex flex-col items-center address-mobile">
-            <div class="card-1 flex flex-col items-center p-6 bg-gray-800 rounded-md shadow-sm m-4 max-w-xs w-full">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-map-pin text-indigo-600 mb-4 h-12 w-12">
-                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-                    <circle cx="12" cy="10" r="3"></circle>
-                </svg>
-                <h3 class="text-xl font-semibold text-gray-100 mb-2">Address</h3>
-                <p class="text-gray-400 text-center">
-                    <a href="https://www.google.com/maps/search/Vital+Food+Adelaide+CBD" target="_blank" class="text-gray-400 hover:underline">
-                        Level 2, 269 Portrush Road, SA 5073
-                    </a>
-                </p>
+    <!-- Hero Section -->
+    <section class="contact-hero">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo" href="index.html">
+                    <img src="images/logonew1.png" alt="VitalFoods Logo" class="logo-img">
+                    <span class="logo-text">VitalFoods</span>
+                </div>
+
+                <div class="nav-links" id="navLinks">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="products.html" class="nav-link">Products</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="contact.html" class="nav-link active">Contact</a>
+                </div>
+
+                <div class="nav-actions">
+                    <div class="cart-icon" onclick="window.location.href='cart.html'">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+                        </svg>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </div>
+                    <div class="user-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                            <circle cx="12" cy="7" r="4" />
+                        </svg>
+                    </div>
+                    <button class="mobile-menu-btn" id="mobileMenuBtn">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
             </div>
-            <div class="flex flex-col items-center p-6 bg-gray-800 rounded-md shadow-sm m-4 max-w-xs w-full">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-phone text-indigo-600 mb-4 h-12 w-12">
-                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-3.1-8.63A2 2 0 0 1 4.11 2H7.07a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-1.18 2.19l-.7.35a18.79 18.79 0 0 0 6.14 6.14l.35-.7a2 2 0 0 1 2.19-1.18 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
-                </svg>
-                <h3 class="text-xl font-semibold text-gray-100 mb-2">Phone</h3>
-                <p class="text-gray-400 text-center">
-                    <a href="tel:+61 0493608107" class="text-gray-400 hover:underline">
-                        +61 0493608107
-                    </a>
-                </p>
-            </div>
-            <div class="flex flex-col items-center p-6 bg-gray-800 rounded-md shadow-sm m-4 max-w-xs w-full">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-mail text-indigo-600 mb-4 h-12 w-12">
-                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
-                    <polyline points="22,6 12,13 2,6"></polyline>
-                </svg>
-                <h3 class="text-xl font-semibold text-gray-100 mb-2">Email</h3>
-                <p class="text-gray-400 text-center">
-                    <a href="mailto:vitalfood.au@gmail.com" class="text-gray-400 hover:underline">
-                        vitalfood.au@gmail.com
-                    </a>
-                </p>
-            </div>
+        </nav>
+        <div class="hero-bg">
+            <div class="floating-element" style="left: 25%; top: 20%; animation-delay: 2s;"></div>
+            <div class="floating-element" style="left: 65%; top: 40%; animation-delay: 5s;"></div>
         </div>
 
-        <div id="message-box" class="message-box"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Get in Touch</h1>
+
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <h2>Send us a Message</h2>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" placeholder="Your email" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="8" placeholder="Type Message..." required
+                                style="height: 211px;"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <line x1="22" y1="2" x2="11" y2="13" />
+                                <polygon points="22,2 15,22 11,13 2,9 22,2" />
+                            </svg>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="contact-info">
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                            </svg>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Phone</h3>
+                            <p>(08) 8390 0499</p>
+                            <p> (07) 4552 8139</p>
+                            <span>Mon-Fri, 9AM-6PM IST</span>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                <polyline points="22,6 12,13 2,6" />
+                            </svg>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p>support@vitalfoods.com</p>
+                            <p>info@vitalfoods.com</p>
+                            <span>We respond within 24 hours</span>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Address</h3>
+                            <p>45 Stirling Road,</p>
+                            <p>North Lakes, QLD 4509, Australia</p>
+                            <span>Visit our headquarters</span>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <circle cx="12" cy="12" r="10" />
+                                <polyline points="12,6 12,12 16,14" />
+                            </svg>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Business Hours</h3>
+                            <p>Monday - Friday: 9AM - 6PM</p>
+                            <p>Saturday: 10AM - 4PM</p>
+                            <span>Sunday: Closed</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d28382.717142740243!2d152.9933607937506!3d-27.224183981920493!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b93e4e95a0f9dc9%3A0x502a35af3df04f0!2sNorth%20Lakes%20QLD%204509%2C%20Australia!5e0!3m2!1sen!2sin!4v1756845815166!5m2!1sen!2sin"
+                    width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+
+        </div>
 
     </section>
 
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            const contactForm = document.getElementById('contactForm');
-            const messageBox = document.getElementById('message-box');
+    <!-- Contact Content -->
 
-            function showMessage(message, type) {
-                messageBox.textContent = message;
-                messageBox.className = `message-box ${type}`;
-                messageBox.style.display = 'block';
-                setTimeout(() => {
-                    messageBox.style.display = 'none';
-                }, 3000);
-            }
-
-            contactForm.addEventListener('submit', async function(event) {
-                event.preventDefault();
-
-                const name = document.getElementById('name').value;
-                const email = document.getElementById('email').value;
-                const phone = document.getElementById('phone').value;
-                const message = document.getElementById('message').value;
-
-                try {
-                    const response = await fetch('http://localhost:3000/send-contact-email', {
-                        method: 'POST',
-                        headers: {
-                            'Content-Type': 'application/json',
-                        },
-                        body: JSON.stringify({ name, email, phone, message })
-                    });
-
-                    const result = await response.json();
-
-                    if (result.success) {
-                        showMessage('Message sent successfully!', 'success');
-                        contactForm.reset();
-                    } else {
-                        showMessage('Failed to send message: ' + (result.message || 'Unknown error'), 'error');
-                    }
-                } catch (error) {
-                    console.error('Error:', error);
-                    showMessage('There was an error connecting to the server. Please try again later.', 'error');
-                }
-            });
-        });
-    </script>
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
 </body>
+
 </html>

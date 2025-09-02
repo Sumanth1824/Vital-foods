@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - VitalFoods</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+   
+    <!-- Hero Section -->
+    <section class="about-hero">
+         <!-- Navigation -->
+     <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo" href="index.html">
+                <img src="images/logonew1.png" alt="VitalFoods Logo" class="logo-img">
+                <span class="logo-text">VitalFoods</span>
+            </div>
+            
+            <div class="nav-links" id="navLinks">
+                <a href="index.html" class="nav-link ">Home</a>
+                <a href="products.html" class="nav-link">Products</a>
+                <a href="about.html" class="nav-link active">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            
+            <div class="nav-actions">
+                <div class="cart-icon" onclick="window.location.href='cart.html'">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/>
+                    </svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </div>
+                <div class="user-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                        <circle cx="12" cy="7" r="4"/>
+                    </svg>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+        <div class="hero-bg">
+            <div class="floating-element" style="left: 15%; top: 25%; animation-delay: 0s;"></div>
+            <div class="floating-element" style="left: 75%; top: 35%; animation-delay: 3s;"></div>
+            <div class="floating-element" style="left: 50%; top: 75%; animation-delay: 6s;"></div>
+        </div>
+        
+        <div class="hero-content">
+            <h1 class="hero-title">
+                About
+                <span class="gradient-text">VitalFoods</span>
+            </h1>
+            <p class="hero-subtitle">
+                Pioneering the future of health supplements with science-backed formulations 
+                and unwavering commitment to your wellness journey.
+            </p>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">50K+</div>
+                    <div class="stat-label">Happy Customers</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">15+</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">100+</div>
+                    <div class="stat-label">Products Developed</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">25+</div>
+                    <div class="stat-label">Countries Served</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Story Section -->
+    <section class="story-section">
+        <div class="container">
+            <div class="story-grid">
+                <div class="story-content">
+                    <h2>Our Story</h2>
+                    <div class="story-text">
+                        <p>
+                            Founded in 2010 by a team of medical professionals and nutritionists, VitalFoods began with a simple mission: 
+                            to make premium health supplements accessible to everyone, regardless of their location or background.
+                        </p>
+                        <p>
+                            What started as a small research lab has grown into a global company trusted by over 50,000 customers worldwide. 
+                            Our commitment to quality, transparency, and scientific rigor remains unchanged.
+                        </p>
+                        <p>
+                            Today, we continue to innovate and develop new solutions, always keeping your health and wellbeing at the center 
+                            of everything we do. Every product we create is a testament to our belief that everyone deserves access to 
+                            the best possible health supplements.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="story-image">
+                    <img src="https://images.pexels.com/photos/3985163/pexels-photo-3985163.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Our laboratory">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="values-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Values</h2>
+                <p>The principles that guide everything we do and shape our commitment to your health.</p>
+            </div>
+            
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                        </svg>
+                    </div>
+                    <h3>Health First</h3>
+                    <p>Every decision we make is guided by what's best for your health and wellbeing.</p>
+                </div>
+                
+                <div class="value-card">
+                    <div class="value-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M6 9l6 6 6-6"/>
+                            <path d="M12 3v18"/>
+                        </svg>
+                    </div>
+                    <h3>Quality Excellence</h3>
+                    <p>We maintain the highest standards in every aspect of our product development and manufacturing.</p>
+                </div>
+                
+                <div class="value-card">
+                    <div class="value-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/>
+                            <line x1="12" y1="17" x2="12.01" y2="17"/>
+                        </svg>
+                    </div>
+                    <h3>Innovation</h3>
+                    <p>Constantly researching and developing new solutions to meet evolving health needs.</p>
+                </div>
+                
+                <div class="value-card">
+                    <div class="value-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M2 12h20"/>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                        </svg>
+                    </div>
+                    <h3>Global Impact</h3>
+                    <p>Making premium health supplements accessible to people around the world.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Meet Our Team</h2>
+                <p>The brilliant minds behind VitalFoods, dedicated to advancing your health through innovation and expertise.</p>
+            </div>
+            
+            <div class="team-grid" id="teamGrid">
+                <!-- Team members will be loaded here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="mission-section">
+        <div class="container">
+            <div class="mission-content">
+                <div class="mission-icon">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"/>
+                        <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/>
+                        <line x1="12" y1="17" x2="12.01" y2="17"/>
+                    </svg>
+                </div>
+                <h2>Our Mission</h2>
+                <p>
+                    To empower individuals worldwide with premium, science-backed health supplements that support 
+                    their journey toward optimal wellness. We believe that everyone deserves access to the highest 
+                    quality nutritional support, backed by rigorous research and made with the finest ingredients.
+                </p>
+                <a href="contact.html" class="btn btn-light">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                        <circle cx="9" cy="7" r="4"/>
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                    </svg>
+                    Join Our Community
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <script>
+        // Team data
+const teamMembers = [
+    {
+        name: "Dr. Sarah Johnson",
+        role: "Chief Medical Officer",
+        image: "https://images.pexels.com/photos/5215024/pexels-photo-5215024.jpeg?auto=compress&cs=tinysrgb&w=400",
+        bio: "With over 15 years of experience in nutritional medicine, Dr. Johnson leads our research and development team in creating scientifically-backed health solutions."
+    },
+    {
+        name: "Michael Chen",
+        role: "Head of Product Development", 
+        image: "https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=400",
+        bio: "Michael brings innovative formulation expertise, ensuring our products meet the highest quality standards while remaining accessible to everyone."
+    },
+    {
+        name: "Dr. Priya Sharma",
+        role: "Quality Assurance Director",
+        image: "https://images.pexels.com/photos/5327580/pexels-photo-5327580.jpeg?auto=compress&cs=tinysrgb&w=400", 
+        bio: "Dr. Sharma oversees our rigorous testing protocols and ensures every product meets international safety and efficacy standards."
+    },
+    {
+        name: "James Rodriguez",
+        role: "Customer Experience Lead",
+        image: "https://images.pexels.com/photos/2379005/pexels-photo-2379005.jpeg?auto=compress&cs=tinysrgb&w=400",
+        bio: "James is passionate about connecting with our customers and ensuring they have the best possible experience with our products and services."
+    }
+];
+
+// Cart functions
+function getCart() {
+    const cart = localStorage.getItem('vitalfoodsCart');
+    return cart ? JSON.parse(cart) : [];
+}
+
+function updateCartCount() {
+    const cart = getCart();
+    const totalItems = cart.reduce((sum, item) => sum + item.cartQuantity, 0);
+    const cartCountElement = document.getElementById('cartCount');
+    
+    if (cartCountElement) {
+        cartCountElement.textContent = totalItems;
+        if (totalItems > 0) {
+            cartCountElement.classList.add('visible');
+        } else {
+            cartCountElement.classList.remove('visible');
+        }
+    }
+}
+
+// Create team card
+function createTeamCard(member, index) {
+    const card = document.createElement('div');
+    card.className = 'team-card fade-in';
+    card.style.animationDelay = `${index * 0.1}s`;
+    
+    card.innerHTML = `
+        <div class="team-image">
+            <img src="${member.image}" alt="${member.name}">
+        </div>
+        <div class="team-info">
+            <h3>${member.name}</h3>
+            <p class="team-role">${member.role}</p>
+            <p class="team-bio">${member.bio}</p>
+        </div>
+    `;
+    
+    return card;
+}
+
+// Animate counters
+function animateCounters() {
+    const counters = document.querySelectorAll('.stat-number');
+    
+    counters.forEach(counter => {
+        const target = counter.textContent;
+        const numericValue = parseInt(target.replace(/\D/g, ''));
+        const suffix = target.replace(/\d/g, '');
+        
+        let current = 0;
+        const increment = numericValue / 100;
+        const timer = setInterval(() => {
+            current += increment;
+            if (current >= numericValue) {
+                current = numericValue;
+                clearInterval(timer);
+            }
+            counter.textContent = Math.floor(current) + suffix;
+        }, 20);
+    });
+}
+
+// Initialize page
+document.addEventListener('DOMContentLoaded', () => {
+    updateCartCount();
+    
+    // Load team members
+    const teamGrid = document.getElementById('teamGrid');
+    if (teamGrid) {
+        teamMembers.forEach((member, index) => {
+            teamGrid.appendChild(createTeamCard(member, index));
+        });
+    }
+    
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const navLinks = document.getElementById('navLinks');
+    
+    if (mobileMenuBtn && navLinks) {
+        mobileMenuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('mobile-open');
+        });
+    }
+    
+    // Intersection Observer for animations
+    const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+    };
+    
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                
+                // Animate counters when stats section is visible
+                if (entry.target.classList.contains('stats-section')) {
+                    animateCounters();
+                }
+            }
+        });
+    }, observerOptions);
+    
+    // Observe all animation elements
+    document.querySelectorAll('.fade-in, .slide-in-left, .slide-in-right, .stats-section').forEach(el => {
+        observer.observe(el);
+    });
+});
+    </script>
+</body>
+</html>
